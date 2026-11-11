@@ -150,6 +150,13 @@ export default async function InsightPage({ params }: Props) {
                   See the search and assessment process
                 </Link>
               </div>
+              {insight.slug === "media-agency-strategy-planning-recruitment-manchester" ? (
+                <div>
+                  <Link className="text-link" href="/insights/manchester-north-west-marketing-salary-guide-2026">
+                    View the Manchester &amp; North West salary guide
+                  </Link>
+                </div>
+              ) : null}
             </aside>
           </div>
         </section>
