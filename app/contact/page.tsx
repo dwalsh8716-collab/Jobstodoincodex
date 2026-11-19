@@ -1,6 +1,7 @@
 import Link from "next/link";
 import styles from "@/components/AboutConversion.module.css";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
+import { BookingButton } from "@/components/BookingButton";
 import { ContactForm } from "@/components/ContactForm";
 import { LinkedInProfileLink } from "@/components/LinkedInProfileLink";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
@@ -73,6 +74,24 @@ export default function ContactPage() {
               <h2>Quick question or proper brief?</h2>
               <div><h3>Quick question</h3><p>WhatsApp is normally quickest if you just want to ask something or sense-check a role.</p></div>
               <div><h3>More context to share</h3><p>Use the form if you’ve got a brief, salary, role detail or a bit more context you want David to read properly.</p><Link className="text-link" href="#contact-form">Send the brief</Link></div>
+              <div id="coffee">
+                <h3>Rather have a coffee?</h3>
+                <p>If you&apos;re in Manchester and a conversation in person would help, send me a message and we&apos;ll see what makes sense. A 15-minute phone call works too.</p>
+                <div className="button-row">
+                  <WhatsAppButton
+                    intent="coffee"
+                    label="Ask about a coffee"
+                    location="contact_routes"
+                    variant="text"
+                  />
+                  <BookingButton
+                    label="Book a 15-minute call"
+                    location="contact_coffee_route"
+                    intent="book_call"
+                    variant="text"
+                  />
+                </div>
+              </div>
             </div>
           </div>
           <div id="contact-form">

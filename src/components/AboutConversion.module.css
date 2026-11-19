@@ -21,7 +21,7 @@
 .contact :global(.split) { align-items: start; }
 .contact h2 { font-size: 1.75rem; }
 .contactRoutes { margin-top: 40px; }
-.contactRoutes > div { border-top: 1px solid var(--color-dark-line); margin-top: 24px; padding-top: 20px; }
+.contactRoutes > div { border-top: 1px solid var(--color-dark-line); margin-top: 24px; padding-top: 20px; scroll-margin-top: 96px; }
 .contactRoutes h3 { font-size: 1.2rem; }
 .contactRoutes p { line-height: 1.65; margin-top: 12px; }
 .contact :global(.contact-options-card) { border-radius: var(--radius-xs); box-shadow: none; }

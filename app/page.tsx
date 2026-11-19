@@ -411,8 +411,17 @@ export default async function HomePage() {
             </Reveal>
             <Reveal delay={360}>
               <div className="button-row home-actions">
-                <Link className="button button-primary" href="/contact">
-                  Talk to David
+                <Link
+                  className="button button-primary"
+                  href="/contact#coffee"
+                  aria-label="Coffee? Talk to David about meeting in Manchester"
+                  {...analyticsAttributes("cta_click", {
+                    label: "Coffee?",
+                    href: "/contact#coffee",
+                    location: "homepage founder block",
+                  })}
+                >
+                  Coffee?
                 </Link>
                 <LinkedInProfileLink
                   label="Connect on LinkedIn"

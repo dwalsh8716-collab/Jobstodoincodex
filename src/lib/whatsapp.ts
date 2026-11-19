@@ -10,6 +10,8 @@ export const whatsAppMessages = {
   candidates:
     "Hi David, I've seen Essential Resourcing and wanted to speak to you about my next move.",
   jobs: "Hi David, I've seen the role on Essential Resourcing and wanted to ask about it.",
+  coffee:
+    "Hi David, I wanted to have a conversation. Would coffee in Manchester make sense, or should we start with a call?",
 } as const;
 
 export type WhatsAppIntent = keyof typeof whatsAppMessages;
