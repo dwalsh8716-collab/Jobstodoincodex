@@ -1,6 +1,8 @@
 import type { SanityContentHubPages } from "./sanity-types";
 import { aiSearchQuestions } from "./content";
 
+export const seniorClientServicesSlug = "when-to-hire-a-client-services-director";
+
 export const fallbackContentHubPages: SanityContentHubPages = {
   _id: "contentHubPages",
   jobs: {

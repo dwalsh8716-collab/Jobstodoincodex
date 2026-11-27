@@ -1,3 +1,5 @@
+import type { PortableTextBlock } from "next-sanity";
+
 export type CTA = {
   label: string;
   href: string;
@@ -112,6 +114,7 @@ export type Insight = {
   readingTime: string;
   author: string;
   body: Array<{ heading: string; content: string[] }>;
+  portableBody?: PortableTextBlock[];
   pullQuote?: string;
   faqs: FAQ[];
   relatedServiceSlugs: string[];

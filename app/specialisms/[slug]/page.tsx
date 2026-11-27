@@ -12,12 +12,15 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTASection } from "@/components/CTASection";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { seniorClientServicesSlug } from "@/lib/content-hub-pages";
 import { specialisms, getSpecialismBySlug } from "@/lib/content";
 import { createMetadata } from "@/lib/seo";
 
 type Props = {
   params: Promise<{ slug: string }>;
 };
+
+const agencySpecialismSlug = "agency-client-services-leadership";
 
 export function generateStaticParams() {
   return specialisms.map((specialism) => ({ slug: specialism.slug }));
@@ -40,7 +43,11 @@ export default async function SpecialismPage({ params }: Props) {
   const specialism = getSpecialismBySlug(slug);
   if (!specialism) notFound();
   const editorial = specialismEditorial[specialism.slug];
-  const insights = (await getPublicInsights())
+  const publicInsights = await getPublicInsights();
+  const agencyInsight = publicInsights.find(
+    (item) => item.slug === seniorClientServicesSlug && item.status === "published" && !item.noIndex,
+  );
+  const insights = publicInsights
     .filter(
       (item) =>
         item.status === "published" &&
@@ -48,11 +55,14 @@ export default async function SpecialismPage({ params }: Props) {
           (specialism.slug === "marketing-and-leadership" &&
             item.slug ===
               "marketing-recruitment-manchester-north-west-guide") ||
-          (specialism.slug === "agency-client-services-leadership" &&
+          (specialism.slug === agencySpecialismSlug && !agencyInsight &&
             item.slug ===
               "why-hiring-senior-agency-people-is-harder-than-matching-clients-and-job-titles")),
     )
     .slice(0, 2);
+  if (specialism.slug === agencySpecialismSlug && agencyInsight) {
+    insights.unshift(agencyInsight);
+  }
   const proof =
     specialism.slug === "agency-client-services-leadership"
       ? (await getPublicCaseStudies()).find(

@@ -232,8 +232,8 @@ export function articleSchema(insight: Insight) {
       name: siteConfig.name,
       logo: { "@type": "ImageObject", url: absoluteUrl(siteConfig.logoDark) },
     },
-    datePublished: insight.publishedDate,
-    dateModified: insight.updatedDate,
+    ...(insight.publishedDate ? { datePublished: insight.publishedDate } : {}),
+    ...(insight.updatedDate ? { dateModified: insight.updatedDate } : {}),
     image: absoluteUrl(siteConfig.ogImage),
     mainEntityOfPage: absoluteUrl(`/insights/${insight.slug}`),
   };

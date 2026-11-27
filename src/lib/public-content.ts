@@ -732,6 +732,10 @@ function mapService(item: SanityService, fallback?: Service): Service {
 }
 
 function mapInsight(item: SanityInsight, fallback?: Insight): Insight {
+  const textBlocks = item.body?.filter((block) => block._type === "block");
+  const hasRichText = textBlocks?.some(
+    (block) => block.listItem || block.markDefs?.length || block.style === "h3",
+  );
   const featuredImage = item.heroImage?.asset?.url
     ? {
         type: "image" as const,
@@ -769,6 +773,7 @@ function mapInsight(item: SanityInsight, fallback?: Insight): Insight {
     readingTime: item.readingTime || fallback?.readingTime || "5 min read",
     author: item.author?.name || fallback?.author || "David Walsh",
     body: bodySections(item.body, fallback?.body),
+    portableBody: hasRichText ? textBlocks : fallback?.portableBody,
     faqs: item.faqs ?? fallback?.faqs ?? [],
     relatedServiceSlugs: item.relatedServices
       ? referenceSlugs(item.relatedServices)

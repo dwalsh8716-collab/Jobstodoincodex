@@ -1,3 +1,4 @@
+import type { PortableTextBlock } from "next-sanity";
 import type { CTA, FAQ } from "./types";
 
 export type SanityImage = {
@@ -477,7 +478,7 @@ export type SanityInsight = SanitySeo & {
   readingTime?: string;
   heroImage?: SanityImage;
   media?: SanityVideo;
-  body?: SanityPortableTextBlock[];
+  body?: PortableTextBlock[];
   faqs?: FAQ[];
   relatedServices?: SanityCardReference[];
   relatedInsights?: SanityCardReference[];

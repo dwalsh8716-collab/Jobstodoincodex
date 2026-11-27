@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTASection } from "@/components/CTASection";
 import { FAQAccordion } from "@/components/FAQAccordion";
+import { InsightProse } from "@/components/InsightProse";
 import { LinkedInProfileLink } from "@/components/LinkedInProfileLink";
 import { RichMediaBlock } from "@/components/RichMedia";
 import { SchemaScript } from "@/components/SchemaScript";
@@ -40,12 +41,21 @@ export async function generateMetadata({ params }: Props) {
   const { slug } = await params;
   const insight = await getPublicInsight(slug);
   if (!insight || insight.status !== "published") return {};
-  return createMetadata({
+  const metadata = createMetadata({
     title: insight.seoTitle,
     description: insight.metaDescription,
     path: `/insights/${insight.slug}`,
     noIndex: insight.noIndex,
   });
+  return {
+    ...metadata,
+    openGraph: {
+      ...metadata.openGraph,
+      type: "article" as const,
+      ...(insight.publishedDate ? { publishedTime: insight.publishedDate } : {}),
+      ...(insight.updatedDate ? { modifiedTime: insight.updatedDate } : {}),
+    },
+  };
 }
 
 export default async function InsightPage({ params }: Props) {
@@ -97,8 +107,9 @@ export default async function InsightPage({ params }: Props) {
                 <>By <Link href="/about-david-walsh">David Walsh</Link>, Founder, Essential Resourcing</>
               ) : (
                 <>By {insight.author}</>
-              )} · Published {insight.publishedDate} · Updated{" "}
-              {insight.updatedDate} · {insight.readingTime}
+              )} · Published {insight.publishedDate}
+              {insight.updatedDate !== insight.publishedDate ? ` · Updated ${insight.updatedDate}` : ""}
+              {" · "}{insight.readingTime}
             </p>
             {isDavidAuthored ? (
               <LinkedInProfileLink
@@ -112,7 +123,9 @@ export default async function InsightPage({ params }: Props) {
         <section className="section surface">
           <div className={`container ${styles.reading}`}>
             <div className="article-body">
-              {insight.body.map((section) => (
+              {insight.portableBody ? (
+                <InsightProse blocks={insight.portableBody} />
+              ) : insight.body.map((section) => (
                 <section key={section.heading}>
                   <h2>{section.heading}</h2>
                   {section.content.map((paragraph) => (
