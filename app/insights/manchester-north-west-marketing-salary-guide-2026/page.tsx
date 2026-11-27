@@ -26,6 +26,8 @@ import { SalarySenseCheckForm } from "./SalarySenseCheckForm";
 import { SalaryChecker } from "./SalaryChecker";
 import { analyticsAttributes } from "@/lib/analytics";
 import { getCandidateApplicationDropStatus } from "@/lib/candidate-application-drop";
+import { headOfCommunicationsSlug, seniorClientServicesSlug } from "@/lib/content-hub-pages";
+import { getPublicInsights } from "@/lib/public-content";
 
 const baseMetadata = createMetadata({
   title: guide.seoTitle,
@@ -107,7 +109,11 @@ const navigation = [
   "Fractional & Interim",
 ];
 
-export default function SalaryGuidePage() {
+export default async function SalaryGuidePage() {
+  const publishedInsights = await getPublicInsights();
+  const hasInsight = (slug: string) => publishedInsights.some(
+    (item) => item.slug === slug && item.status === "published" && !item.noIndex,
+  );
   const { canAcceptCvUploads } = getCandidateApplicationDropStatus();
   const schema = {
     ...articleSchema(guide),
@@ -385,6 +391,24 @@ export default function SalaryGuidePage() {
                         For help shaping a marketing brief, explore{" "}
                         <Link href="/specialisms/marketing-and-leadership">
                           Marketing &amp; Leadership
+                        </Link>
+                        .
+                      </p>
+                    )}
+                    {table.id === "agency" && hasInsight(seniorClientServicesSlug) && (
+                      <p className={styles.prose}>
+                        Not sure which level to hire at? Read{" "}
+                        <Link href={`/insights/${seniorClientServicesSlug}`}>
+                          when an agency founder should hire a senior client services leader
+                        </Link>
+                        .
+                      </p>
+                    )}
+                    {table.id === "pr-communications" && hasInsight(headOfCommunicationsSlug) && (
+                      <p className={styles.prose}>
+                        Still working out the remit? Read{" "}
+                        <Link href={`/insights/${headOfCommunicationsSlug}`}>
+                          how to brief a Head of Communications or PR Director hire
                         </Link>
                         .
                       </p>

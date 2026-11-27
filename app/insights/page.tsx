@@ -5,7 +5,7 @@ import { InsightCard } from "@/components/Cards";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTASection } from "@/components/CTASection";
 import { SchemaScript } from "@/components/SchemaScript";
-import { seniorClientServicesSlug } from "@/lib/content-hub-pages";
+import { headOfCommunicationsSlug, seniorClientServicesSlug } from "@/lib/content-hub-pages";
 import {
   getPublicCaseStudies,
   getPublicContentHubPages,
@@ -53,7 +53,7 @@ export default async function InsightsPage() {
   ]);
   const published = orderBySlug(
     insights.filter((insight) => insight.status === "published"),
-    [...new Set([seniorClientServicesSlug, ...(copy?.displayOrder || [])])],
+    [...new Set([seniorClientServicesSlug, headOfCommunicationsSlug, ...(copy?.displayOrder || [])])],
   );
   const publishedCaseStudies = caseStudies.filter(
     (caseStudy) => caseStudy.status === "published" && !caseStudy.noIndex,

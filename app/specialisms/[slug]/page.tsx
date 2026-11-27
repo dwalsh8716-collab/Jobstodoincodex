@@ -12,7 +12,7 @@ import { notFound } from "next/navigation";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { CTASection } from "@/components/CTASection";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
-import { seniorClientServicesSlug } from "@/lib/content-hub-pages";
+import { headOfCommunicationsSlug, seniorClientServicesSlug } from "@/lib/content-hub-pages";
 import { specialisms, getSpecialismBySlug } from "@/lib/content";
 import { createMetadata } from "@/lib/seo";
 
@@ -21,6 +21,10 @@ type Props = {
 };
 
 const agencySpecialismSlug = "agency-client-services-leadership";
+const featuredInsightBySpecialism: Record<string, string> = {
+  [agencySpecialismSlug]: seniorClientServicesSlug,
+  "pr-communications-content": headOfCommunicationsSlug,
+};
 
 export function generateStaticParams() {
   return specialisms.map((specialism) => ({ slug: specialism.slug }));
@@ -44,8 +48,9 @@ export default async function SpecialismPage({ params }: Props) {
   if (!specialism) notFound();
   const editorial = specialismEditorial[specialism.slug];
   const publicInsights = await getPublicInsights();
-  const agencyInsight = publicInsights.find(
-    (item) => item.slug === seniorClientServicesSlug && item.status === "published" && !item.noIndex,
+  const featuredInsight = publicInsights.find(
+    (item) => item.slug === featuredInsightBySpecialism[specialism.slug] &&
+      item.status === "published" && !item.noIndex,
   );
   const insights = publicInsights
     .filter(
@@ -55,13 +60,13 @@ export default async function SpecialismPage({ params }: Props) {
           (specialism.slug === "marketing-and-leadership" &&
             item.slug ===
               "marketing-recruitment-manchester-north-west-guide") ||
-          (specialism.slug === agencySpecialismSlug && !agencyInsight &&
+          (specialism.slug === agencySpecialismSlug && !featuredInsight &&
             item.slug ===
               "why-hiring-senior-agency-people-is-harder-than-matching-clients-and-job-titles")),
     )
     .slice(0, 2);
-  if (specialism.slug === agencySpecialismSlug && agencyInsight) {
-    insights.unshift(agencyInsight);
+  if (featuredInsight) {
+    insights.unshift(featuredInsight);
   }
   const proof =
     specialism.slug === "agency-client-services-leadership"
