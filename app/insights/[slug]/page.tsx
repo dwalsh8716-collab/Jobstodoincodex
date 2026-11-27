@@ -95,7 +95,7 @@ export default async function InsightPage({ params }: Props) {
         ]}
       />
       <article>
-        <section className="section dark">
+        <section className={`section dark ${insight.portableBody ? styles.insightHero : ""}`}>
           <div className="container section-heading">
             <p className="eyebrow">
               {insight.cardCategory || insight.category}

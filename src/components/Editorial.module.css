@@ -33,3 +33,4 @@
 .roleHeading { font-size: 1.25rem; line-height: 1.35; margin-top: 12px; }
 @media(max-width:1023px){.page h1{font-size:3.25rem}.page h2{font-size:2.4rem}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.reading h2{font-size:2rem}}
 @media(max-width:767px){.page h1{font-size:2.5rem}.page h2{font-size:2rem}.cards,.topics{grid-template-columns:minmax(0,1fr)}.reading h2{font-size:1.75rem}}
+@media(max-width:380px){.insightHero h1{font-size:2rem}}
