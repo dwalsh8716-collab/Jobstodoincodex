@@ -171,6 +171,7 @@ const nextConfig: NextConfig = {
 };
 
 export default withSentryConfig(nextConfig, {
+  telemetry: false,
   silent: true,
   webpack: {
     treeshake: {

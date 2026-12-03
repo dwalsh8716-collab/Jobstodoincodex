@@ -150,9 +150,9 @@ export const defaultHomePageContent: HomePageContent = {
   heroEyebrow:
     "Founder-led marketing recruitment · Leadership search · Digital · PR · Agencies",
   heroHeadline: "Helping Businesses Make Better Hiring Decisions.",
-  heroSubheadline: "Marketing recruitment · Leadership search · Fractional Leadership · Market intelligence",
+  heroSubheadline: "Before you hire a Marketing Manager, it’s worth asking who’s going to decide where the budget goes. That one question can change the whole brief.",
   heroLede:
-    "Technology helps find people. Experience and judgement work out who's actually good.",
+    "I’m David Walsh. I help agencies and in-house teams work out who they need, what to pay and how to find them. Manchester-based, with a North West network and UK-wide reach for senior and specialist hires.",
   heroPrimaryCta: {
     label: "Sense-check a brief",
     href: "/contact",

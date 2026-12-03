@@ -5,8 +5,8 @@ export const whatsAppMessages = {
     "Hi David, I've been on the Essential Resourcing website and wanted to speak to you.",
   hiring:
     "Hi David, I'm hiring and wanted to speak to you about a marketing or communications role.",
-  strategicInterim:
-    "Hi David, I'd like to speak to you about fractional or interim support.",
+  fractionalLeadership:
+    "Hi David, I'd like to speak to you about Fractional Leadership.",
   candidates:
     "Hi David, I've seen Essential Resourcing and wanted to speak to you about my next move.",
   jobs: "Hi David, I've seen the role on Essential Resourcing and wanted to ask about it.",

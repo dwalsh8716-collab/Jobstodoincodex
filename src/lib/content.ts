@@ -440,7 +440,7 @@ export const services: Service[] = [
     ],
     howEssentialWorks: [
       "Fractional generally means senior leadership for part of the working week over an ongoing period.",
-      "Interim usually means somebody stepping into a role for a defined temporary period.",
+      "For example, a growing team might need a Marketing Director two days a week to set priorities, own the budget and coach its Marketing Manager.",
       "Advisory is typically lighter-touch guidance. Consultancy is often project or recommendation-led.",
       "In reality, the lines can blur.",
       "I'd rather understand what you actually need somebody to do and then work out the right model than force the problem into whichever label happens to be fashionable.",
@@ -482,7 +482,7 @@ export const services: Service[] = [
       },
       {
         title: "Define the model",
-        description: "Fractional, interim, advisory or permanent?",
+        description: "Fractional, advisory or permanent?",
       },
       {
         title: "Define the mandate",
@@ -512,7 +512,7 @@ export const services: Service[] = [
     ],
     marketFitEyebrow: "Fractional Leadership",
     marketFitHeading: "What is Fractional Leadership?",
-    judgementEyebrow: "Fractional, interim, advisory & consultancy",
+    judgementEyebrow: "Fractional Leadership, advice and consultancy",
     judgementHeading:
       "Don't get too hung up on the label. Get clear on the problem.",
     faqs: [
@@ -522,9 +522,9 @@ export const services: Service[] = [
           "A Fractional marketing leader is an experienced senior marketer who works with a business for a defined number of days or period to provide leadership, direction and practical support.",
       },
       {
-        question: "Is Fractional the same as interim marketing leadership?",
+        question: "How do I know whether part-time leadership will work?",
         answer:
-          "Sometimes. Fractional often means part-time senior leadership. Interim usually means a defined temporary period. In reality, the right model depends on the business problem.",
+          "Agree the decisions the leader owns, the days the team needs them and who has authority when they’re away. If decisions need senior cover every day, consider a full-time hire.",
       },
       {
         question: "How is Fractional different from consultancy?",
@@ -533,9 +533,9 @@ export const services: Service[] = [
       },
       {
         question:
-          "Which roles can be filled on an interim or fractional basis?",
+          "Which roles suit Fractional Leadership?",
         answer:
-          "Common roles include Interim CMO, Interim Marketing Director, Interim Head of Marketing, Interim Growth Director, Interim Digital Director and senior agency leadership.",
+          "Common roles include fractional CMO, fractional Marketing Director, fractional Head of Marketing, fractional Growth Director, fractional Digital Director and senior agency leadership.",
       },
       {
         question: "How many days a week does a Fractional leader usually work?",
@@ -853,7 +853,7 @@ export const insights: Insight[] = [
           "For a senior, confidential or business-critical appointment where you need proper market mapping and direct approaches, retained search may make considerably more sense.",
           "And sometimes you don’t need another permanent employee at all.",
           "You need an experienced senior operator for two or three days a week, or for six months, to create direction and momentum while you work out the longer-term answer.",
-          "That’s where Fractional or interim support comes in.",
+          "That’s where Fractional Leadership comes in.",
         ],
       },
       {
@@ -903,7 +903,7 @@ export const insights: Insight[] = [
         question:
           "Should a senior marketing hire be handled through Permanent Recruitment, Retained Search or Fractional support?",
         answer:
-          "It depends on the problem behind the hire. Permanent Recruitment can work well for accessible specialist roles. Retained Search is usually stronger for senior, confidential or business-critical appointments. Fractional or interim support can be better when the business needs senior help now but is not ready for another permanent hire.",
+          "It depends on the problem behind the hire. Permanent Recruitment can work well for accessible specialist roles. Retained Search is usually stronger for senior, confidential or business-critical appointments. Fractional Leadership can be better when the business needs senior help now but is not ready for another permanent hire.",
       },
     ],
     relatedServiceSlugs: [
@@ -1727,7 +1727,7 @@ export const insights: Insight[] = [
     excerpt:
       "Sometimes a permanent senior hire is not the smartest answer. Fractional can give you senior leadership without rushing the structure.",
     cardExcerpt:
-      "When interim or fractional marketing leadership may make more sense than another permanent senior salary.",
+      "When fractional marketing leadership may make more sense than another permanent senior salary.",
     publishedDate: "2026-09-15",
     updatedDate: "2026-09-15",
     readingTime: "5 min read",
@@ -1800,7 +1800,7 @@ export const insights: Insight[] = [
         ],
       },
       {
-        heading: "Interim or permanent?",
+        heading: "Fractional or permanent?",
         content: [
           "Neither is inherently better.",
           "It depends on the business problem.",
@@ -1816,12 +1816,12 @@ export const insights: Insight[] = [
           "When senior marketing leadership is needed quickly but the business is not ready, able or certain enough to make the right permanent appointment.",
       },
       {
-        question: "Is Fractional the same as interim marketing leadership?",
+        question: "How do I know whether part-time leadership will work?",
         answer:
-          "They often overlap. Essential uses Fractional to describe senior marketing leadership for a defined business need, usually closer to the work than detached consultancy.",
+          "Name the decisions that can wait and the ones that need an answer every day. Agree who covers those decisions between the leader’s working days.",
       },
       {
-        question: "How should an interim marketing assignment be scoped?",
+        question: "How should a fractional leadership brief be scoped?",
         answer:
           "Start with the outcome, authority, reporting line, team, budget, days required and what should happen when the assignment ends.",
       },
@@ -2299,9 +2299,9 @@ export const insights: Insight[] = [
     ],
     faqs: [
       {
-        question: "Is Fractional the same as interim marketing leadership?",
+        question: "How do I know whether part-time leadership will work?",
         answer:
-          "Often, yes. Fractional is the phrase many people search for when they need senior leadership for a defined business need.",
+          "Start with the decisions the team needs from its leader each week. Agree who owns the budget and who keeps work moving between those days.",
       },
       {
         question: "How is Fractional different from consultancy?",
@@ -2309,9 +2309,9 @@ export const insights: Insight[] = [
           "A consultant often recommends what should happen. A Fractional leader gets closer to the business and helps make it happen.",
       },
       {
-        question: "Which marketing roles can work on an interim basis?",
+        question: "Which marketing roles can work on a fractional basis?",
         answer:
-          "Common examples include Interim CMO, Marketing Director, Head of Marketing, Growth Director, Digital Director and senior agency leadership roles.",
+          "Common examples include fractional CMO, Marketing Director, Head of Marketing, Growth Director, Digital Director and senior agency leadership roles.",
       },
       {
         question:
@@ -2645,7 +2645,7 @@ export const insightSeeds = [
   "Why strategic but hands-on usually means the brief needs work.",
   "Why your hiring process is putting good people off.",
   "The hidden cost of lowballing senior marketing hires.",
-  "Fractional and interim support is not consultancy. Here is the difference.",
+  "Fractional Leadership is not consultancy. Here is the difference.",
   "Why agencies struggle to hire senior PR people.",
   "What founders actually need from their next marketing leader.",
   "Why more CVs rarely fix a broken brief.",
@@ -2703,7 +2703,7 @@ export const aiSearchQuestions = [
   },
   {
     question:
-      "When should a business hire an interim or fractional CMO or Marketing Director?",
+      "When should a business hire a fractional CMO or Marketing Director?",
     answer:
       "When senior marketing leadership is needed now but a permanent appointment is too early, too slow or simply isn't the right model for the business.",
   },
@@ -3095,7 +3095,7 @@ export const salarySnapshots: SalarySnapshot[] = [
         mid: "To validate",
         high: "To validate",
         notes:
-          "Separate permanent, fractional and interim scope before comparing.",
+          "Separate permanent and fractional scope before comparing.",
       },
     ],
     hiringNotes: [

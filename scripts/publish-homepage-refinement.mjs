@@ -16,7 +16,7 @@ const updates = docs.map((doc) => {
   const items = doc.audienceSection?.client?.items;
   if (!Array.isArray(items)) throw new Error("Client benefit list missing");
   return { doc, set: {
-    heroSubheadline: "Marketing recruitment · Leadership search · Fractional Leadership · Market intelligence",
+    heroSubheadline: "Before you hire a Marketing Manager, it’s worth asking who’s going to decide where the budget goes. That one question can change the whole brief.",
     "servicesSection.intro": "Permanent Recruitment, Retained Search, Fractional Leadership and Market Intelligence & Advisory for marketing, communications, PR, digital and agency hiring.",
     serviceCards,
     "audienceSection.client.items": items.map((item) => item === "Hire permanently, retained or through Fractional" ? "Choose Permanent Recruitment, Retained Search or Fractional Leadership" : item),

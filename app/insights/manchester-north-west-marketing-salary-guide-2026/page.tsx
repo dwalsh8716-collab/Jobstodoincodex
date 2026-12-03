@@ -395,6 +395,14 @@ export default async function SalaryGuidePage() {
                         .
                       </p>
                     )}
+                    {["client-side-marketing", "agency"].includes(table.id) && (
+                      <p className={styles.prose}>
+                        Before you price the role, compare the briefs:{" "}
+                        <Link href={`/insights/the-job-title-isnt-the-brief-senior-marketing-hire#${table.id === "agency" ? "agency" : "in-house"}-hiring-brief`}>
+                          {table.id === "agency" ? "Account Director or Client Services Director?" : "Marketing Manager or Head of Marketing?"}
+                        </Link>
+                      </p>
+                    )}
                     {table.id === "agency" && hasInsight(seniorClientServicesSlug) && (
                       <p className={styles.prose}>
                         Not sure which level to hire at? Read{" "}

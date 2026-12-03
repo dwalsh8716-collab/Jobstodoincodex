@@ -83,7 +83,7 @@ export default async function ServicePage({ params }: Props) {
     service.relatedCaseStudySlugs,
   );
   const whatsAppIntent: WhatsAppIntent =
-    service.slug === "fractional" ? "strategicInterim" : "hiring";
+    service.slug === "fractional" ? "fractionalLeadership" : "hiring";
   const whatsAppLabel = "WhatsApp David";
 
   return (

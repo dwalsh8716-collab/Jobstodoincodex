@@ -33,8 +33,8 @@ describe("whatsapp utilities", () => {
   });
 
   it("uses context-specific messages", () => {
-    expect(whatsAppMessageForIntent("strategicInterim")).toContain(
-      "fractional or interim",
+    expect(whatsAppMessageForIntent("fractionalLeadership")).toContain(
+      "Fractional Leadership",
     );
   });
 

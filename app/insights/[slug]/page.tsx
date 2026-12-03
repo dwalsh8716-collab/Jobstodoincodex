@@ -133,6 +133,26 @@ export default async function InsightPage({ params }: Props) {
                   ))}
                 </section>
               ))}
+              {insight.slug === "the-job-title-isnt-the-brief-senior-marketing-hire" && (
+                <>
+                  <section id="in-house-hiring-brief">
+                    <p className="eyebrow">Illustrative hiring brief · In-house</p>
+                    <h2>Marketing Manager or Head of Marketing?</h2>
+                    <p>Sales wants more leads. Product wants a launch. The founder wants to try a new market. The budget covers one. If the founder sets the priority and the team needs someone to deliver it, I’d brief a Marketing Manager.</p>
+                    <p>Here the founder wants the hire to choose the audience, move spend between channels and defend the decision at the board meeting. That’s a Head of Marketing brief. Give them the authority to go with the title.</p>
+                    <p><strong>At interview I’d ask:</strong> “Talk me through a budget you moved. What stopped getting funded, who disagreed and how did you know you’d made the right call?”</p>
+                    <a className="text-link" href="/hiring-briefs/Marketing-Manager-or-Head-of-Marketing.pdf" download>Download the in-house brief and its 90-day test (PDF)</a>
+                  </section>
+                  <section id="agency-hiring-brief">
+                    <p className="eyebrow">Illustrative hiring brief · Agency</p>
+                    <h2>Account Director or Client Services Director?</h2>
+                    <p>A client wants another round of creative on Friday. One account lead absorbs it, one quotes for it and one rings the MD. The original brief asks for an Account Director to take pressure off the founder.</p>
+                    <p>I’d ask the MD: “If I find you someone brilliant to run your biggest account, who sorts this out on the other two?” Here the gap is across the agency. Give a Client Services Director responsibility for coaching the account leads and agreeing how they handle scope, fees and staffing with Finance and Creative.</p>
+                    <p><strong>At interview I’d ask:</strong> “Tell me about a fee conversation an account lead handled after you coached them. What could they decide for themselves the next time?”</p>
+                    <a className="text-link" href="/hiring-briefs/Account-Director-or-Client-Services-Director.pdf" download>Download the agency brief and its 90-day test (PDF)</a>
+                  </section>
+                </>
+              )}
               {insight.pullQuote ? (
                 <blockquote className="pull-quote">
                   {insight.pullQuote}

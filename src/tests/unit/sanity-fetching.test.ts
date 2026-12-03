@@ -46,7 +46,7 @@ describe("Sanity public fetching layer", () => {
     await expect(getPublicHomePage()).resolves.toMatchObject({
       heroHeadline: "Helping Businesses Make Better Hiring Decisions.",
       heroLede:
-        "Technology helps find people. Experience and judgement work out who's actually good.",
+        "I’m David Walsh. I help agencies and in-house teams work out who they need, what to pay and how to find them. Manchester-based, with a North West network and UK-wide reach for senior and specialist hires.",
       premiumMedia: homepageFeatureVideo,
       servicesSection: {
         cards: expect.arrayContaining([
